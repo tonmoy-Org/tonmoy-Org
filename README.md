@@ -1,5 +1,3 @@
-## About Me
-
 Software Engineer specializing in production web applications, multi-role SaaS platforms, and workflow automation since 2024. Proficient in React, Next.js, Node.js, and Django REST Framework, I have delivered full-lifecycle engineering across 4+ startups in Bangladesh, Canada, and the USA with an emphasis on clean architecture, secure payment and API integrations, and reliable cloud delivery.
 
 Partnering with distributed product teams, I take end-to-end ownership from system design to deployment to ship maintainable, high-performing software.
